@@ -1,0 +1,223 @@
+{
+  "app": {
+    "[project]/src/app/(pages)/(admin)/admin/analytics/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/brands/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/campaign/[id]/edit/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/campaign/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/campaign/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/categories/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/commission/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/customers/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/dashboard/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/hero/[id]/edit/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/hero/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/hero/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/orders/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/payouts/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/products-request/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/products/[id]/edit/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/products/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/products/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/profile/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/testimonials/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/vendor-requests/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(admin)/admin/vendors/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(auth)/brands-registration/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(auth)/login/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(auth)/signup/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/about-us/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/blog/[id]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/blog/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/brands-list/[id]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/brands-list/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/campaign/[slug]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/cart/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/checkout/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/contact-us/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/privacy-policy/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/products/[id]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/search/[id]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/search/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/terms-conditions/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(consumer)/wishlist/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/analytics/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/current-stock/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/customers/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/dashboard/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/earnings/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/invoices/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/losses-damages/[id]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/losses-damages/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/losses-damages/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/messages/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/orders/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/payouts/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/products/[id]/edit/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/products/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/products/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/profile/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/purchase-orders/[id]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/purchase-orders/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/purchase-orders/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/returns/[id]/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/returns/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/returns/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/reviews/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/stock/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/store-settings/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/suppliers/[id]/edit/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/suppliers/create/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/(pages)/(vandor)/brands/suppliers/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ],
+    "[project]/src/app/_not-found/page": [
+      "static/media/ce62453a442c7f35-s.p.0333ktddfbsxy.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

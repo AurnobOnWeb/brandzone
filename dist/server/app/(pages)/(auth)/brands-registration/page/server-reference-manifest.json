@@ -1,0 +1,17 @@
+{
+  "node": {
+    "604fe8a174a3ca73f7573e1df0d04333258ce71f6d": {
+      "workers": {
+        "app/(pages)/(auth)/brands-registration/page": {
+          "moduleId": 676382,
+          "async": false,
+          "exportedName": "register",
+          "filename": "src/lib/actions/vendor.ts"
+        }
+      },
+      "exportedName": "register",
+      "filename": "src/lib/actions/vendor.ts"
+    }
+  },
+  "edge": {}
+}

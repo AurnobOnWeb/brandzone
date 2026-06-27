@@ -1,0 +1,3 @@
+{
+  "/(pages)/(consumer)/campaign/[slug]/page": "app/(pages)/(consumer)/campaign/[slug]/page.js"
+}

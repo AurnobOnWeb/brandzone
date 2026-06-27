@@ -1,0 +1,3 @@
+module.exports=[672733,a=>{"use strict";var b=a.i(907997);let c=async()=>(0,b.jsxs)("div",{children:[(0,b.jsx)("h1",{children:"Return Not Found"}),(0,b.jsx)("p",{children:"We are sorry, but the return you are looking for does not exist."})]});a.s(["default",0,c])},117555,a=>{a.n(a.i(672733))}];
+
+//# sourceMappingURL=src_app_%28pages%29_%28vandor%29_brands_returns_%5Bid%5D_not-found_tsx_04~ekqy._.js.map
